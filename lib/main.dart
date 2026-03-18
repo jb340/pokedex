@@ -1,18 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:pokedex/screens/pokemon_screen.dart';
+import 'screens/pokemon_list_screen.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(const MyApp());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: PokemonScreen(),
+      title: 'Pokemon App',
+      home: PokemonListScreen(),
     );
   }
 }
